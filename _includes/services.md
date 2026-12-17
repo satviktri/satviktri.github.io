@@ -1,5 +1,5 @@
-<section id="service" class="section">
-  <div class="section-header"><p class="section-kicker">Service and recognition</p><h2 class="section-title">Editorial work, professional service, and honors</h2></div>
+<section id="service" class="section"><div class="container">
+  <div class="section-header"><p class="section-kicker">Service and recognition</p><h2 class="section-title">Contributing to the community.</h2></div>
   <div class="service-columns">
     <div class="service-col">
       <h3>Professional service</h3>
@@ -24,4 +24,4 @@
       </ul>
     </div>
   </div>
-</section>
+</div></section>

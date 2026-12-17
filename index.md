@@ -3,142 +3,78 @@ layout: homepage
 sitemap: true
 ---
 
-<section id="about" class="section">
-  <div class="section-header">
-    <p class="section-kicker">About</p>
-    <h2 class="section-title">Medical imaging AI with a focus on people and practice</h2>
+<section id="initiatives" class="section"><div class="container">
+  <div class="section-header section-header--split"><div><p class="section-kicker">01 / Research focus</p><h2 class="section-title">Where technology<br>meets <em>human health.</em></h2></div><p class="section-subtitle">I develop and evaluate AI for medical imaging and cancer care, asking how these systems can become useful, accountable tools across different healthcare settings.</p></div>
+  <div class="focus-grid">
+    <article class="focus-card"><div class="focus-art"><img src="{{ '/assets/img/research/radiation-oncology.webp' | relative_url }}" alt="Conceptual illustration of a radiotherapy linear accelerator with converging red beams" width="960" height="640" loading="lazy" decoding="async"><span class="art-index">01 / PRECISION</span></div><h3>Radiation oncology & imaging</h3><p>Connecting medical physics and AI to clinical workflows, cancer care, and clearer communication with patients.</p><a class="text-link" href="#projects">Explore the research <span aria-hidden="true">↗</span></a></article>
+    <article class="focus-card"><div class="focus-art"><img src="{{ '/assets/img/research/clinical-ai.webp' | relative_url }}" alt="Conceptual glass-blue compute core connecting a network of AI agents" width="960" height="640" loading="lazy" decoding="async"><span class="art-index">02 / INTELLIGENCE</span></div><h3>Artificial intelligence</h3><p>Studying foundation models, spatial reasoning, and multi-agent systems, with evaluation at every step.</p><a class="text-link" href="#publications">Read the publications <span aria-hidden="true">↗</span></a></article>
+    <article class="focus-card"><div class="focus-art"><img src="{{ '/assets/img/research/global-health.webp' | relative_url }}" alt="Conceptual blue-and-white globe with red and blue connections across regions" width="960" height="640" loading="lazy" decoding="async"><span class="art-index">03 / ACCESS</span></div><h3>Global health & equity</h3><p>Working with partners on practical AI for imaging access, clinical education, and patient communication.</p><a class="text-link" href="#global-health">See the collaborations <span aria-hidden="true">↗</span></a></article>
   </div>
-  <div class="section-grid">
-    <div>
+  <div class="governance-note"><span class="note-mark" aria-hidden="true">+</span><p><strong>A foundation in evaluation and governance.</strong> My work also examines the technical, legal, and organizational conditions that shape responsible healthcare AI.</p></div>
+</div></section>
+
+<section id="projects" class="section section--wash"><div class="container">
+  <div class="section-header section-header--split"><div><p class="section-kicker">02 / Selected work</p><h2 class="section-title">Questions into methods.<br>Methods into <em>tools.</em></h2></div><p class="section-subtitle">Open benchmarks, inspectable AI workflows, and research tools built to make the next experiment more rigorous.</p></div>
+  <div class="project-grid">
+    <article class="project"><div class="project__top"><span class="project__index">01</span><svg class="project__glyph" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="8" y="8" width="32" height="32" rx="2" stroke="currentColor" stroke-width="1.5"/><circle cx="24" cy="24" r="10" stroke="currentColor" stroke-width="1.5"/><path d="M24 3v11m0 20v11M3 24h11m20 0h11" stroke="currentColor" stroke-width="1.5"/><circle cx="27" cy="22" r="3" fill="#d82d43"/></svg></div><h3>SPARC-Rad</h3><p class="project-type">Benchmark · 2026 preprint</p><p>Evaluating spatial and anatomical reasoning in radiology vision-language models across CT, MRI, and radiography.</p><p class="project-fact"><strong>300</strong> curated image–question pairs</p><div class="publication__links"><a href="https://penn-rail.github.io/SPARC-Rad-Benchmark/">Benchmark</a><a href="https://arxiv.org/abs/2608.00100">Preprint</a></div></article>
+    <article class="project"><div class="project__top"><span class="project__index">02</span><svg class="project__glyph" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="m10 12 28 0M10 12l14 26m14-26L24 38" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="12" r="5" fill="white" stroke="currentColor" stroke-width="1.5"/><circle cx="38" cy="12" r="5" fill="white" stroke="currentColor" stroke-width="1.5"/><circle cx="24" cy="38" r="5" fill="currentColor"/></svg></div><h3>MARC v1</h3><p class="project-type">Open-source framework · 2026 preprint</p><p>A configurable framework for Multi-Agent Reasoning and Coordination, with explicit stages that make intermediate decisions easier to inspect.</p><p class="project-fact"><strong>API + local</strong> model backends</p><div class="publication__links"><a href="https://github.com/Penn-RAIL/MARC-v1">Code</a><a href="https://arxiv.org/abs/2608.13476">Preprint</a></div></article>
+    <article class="project"><div class="project__top"><span class="project__index">03</span><svg class="project__glyph" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M13 5h17l8 8v30H13V5Z" stroke="currentColor" stroke-width="1.5"/><path d="M29 5v10h9M19 23h12m-12 7h12m-12 7h7" stroke="currentColor" stroke-width="1.5"/><path d="m5 23 3 3 5-7" stroke="#d82d43" stroke-width="2"/></svg></div><h3>CheckSupport</h3><p class="project-type">Research tool · 2026 preprint</p><p>A local LLM workflow that recommends manuscript reporting checklists and helps complete them using evidence from the manuscript.</p><p class="project-fact"><strong>Evidence-led</strong> research reporting</p><div class="publication__links"><a href="https://arxiv.org/abs/2605.16377">Read the preprint</a></div></article>
+  </div>
+</div></section>
+
+<section id="global-health" class="section global-feature"><div class="container">
+  <div class="global-grid"><div class="global-copy"><p class="section-kicker">03 / Global health</p><h2 class="section-title">Better care should<br>have <em>no borders.</em></h2><p>With Penn Medicine, RAD-AID International, and the Botswana–UPenn Partnership, I contribute to work developing MedGemma-based tools for lung disease care.</p><p>The planned pilot brings together AI-assisted triage, structured reporting, culturally adapted multilingual patient summaries, and training for local healthcare teams.</p><a class="text-link text-link--light" href="https://pc3i.upenn.edu/news/pc3i-faculty-farouk-dako-and-fellow-satvik-tripathi-receive-google-org-health-ai-grant-to-advance-equitable-lung-disease-care/">Read the project announcement <span aria-hidden="true">↗</span></a><div class="global-funding"><strong>$110,000</strong><span>Google.org Health AI team grant<br>Announced by PC3I · April 2026</span></div></div><figure class="global-visual"><img class="global-image" src="{{ '/assets/img/research/global-health.webp' | relative_url }}" alt="Conceptual illustration of international research connections around a globe" width="960" height="640" loading="lazy" decoding="async"><div class="global-visual__rule" aria-hidden="true"></div><figcaption class="global-visual__label"><span>PHILADELPHIA ↗ BOTSWANA</span><span>RESEARCH IN PARTNERSHIP</span></figcaption></figure></div>
+  <div class="global-bottom"><article><h3>GHET Registry</h3><p>Explore the GHET Registry, connecting organizations, resources, and needs across global health.</p><a class="text-link text-link--light" href="https://ghetregistry.com/">Visit GHET Registry <span aria-hidden="true">↗</span></a></article><article><h3>Interactive clinical education</h3><p>A “must-see cases” platform exploring LLM-based feedback for radiology residents, mentored by Tessa S. Cook. Supported by a $5,000 Penn Radiology STIR award in 2025.</p><a class="text-link text-link--light" href="#atlases">Explore open learning resources <span aria-hidden="true">↓</span></a></article></div>
+</div></section>
+
+{% include publications.md %}
+
+<section id="atlases" class="section section--wash"><div class="container">
+<div class="atlas-intro"><div class="section-header"><p class="section-kicker">05 / Open learning</p><h2 class="section-title">Complex anatomy.<br><em>Made interactive.</em></h2><p class="section-subtitle">Free visual resources for exploring anatomy, circulation, medical imaging, and cancer staging. Learn a concept, then put it into practice.</p></div><a class="btn btn--blue" href="{{ '/atlases/' | relative_url }}">Explore all atlases <span aria-hidden="true">↗</span></a></div>
+<nav class="atlas-list" aria-label="Interactive medical atlases">{% for atlas in site.data.atlases %}{% unless atlas.published == false %}<a class="atlas-link" href="{{ atlas.id | prepend: '/' | append: '/' | relative_url }}"><span class="atlas-icon" aria-hidden="true">{% include atlas-symbol.html id=atlas.id %}</span><span><strong>{{ atlas.name | escape }}</strong><small>{{ atlas.topic | escape }}</small></span><span aria-hidden="true">↗</span></a>{% endunless %}{% endfor %}</nav>
+<p class="atlas-scope">For education. Each atlas includes its sources, scope, and limitations.</p>
+</div></section>
+
+<section id="about" class="section"><div class="container">
+  <div class="section-header">
+    <p class="section-kicker">06 / About</p>
+    <h2 class="section-title">A researcher.<br>A broader perspective.</h2>
+  </div>
+  <div class="about-grid">
+    <div class="about-copy">
       <p>I am a PhD student in Bioengineering–Medical Physics at the University of Pennsylvania, advised by James Gee, and a Master in Law student at Penn Carey Law, focusing on healthcare and artificial intelligence.</p>
       <p>My research develops and evaluates AI for radiology, radiation oncology, and patient-centered care. I work on medical imaging foundation models, multi-agent systems, and the evaluation methods needed to understand where these tools succeed, where they fail, and how they fit into clinical workflows.</p>
       <p>I have conducted research at Penn since 2021 and am an Innovation Fellow at the Penn Center for Cancer Care Innovation (PC3I). As an AI Scientist with RAD-AID International, I contribute to global radiology initiatives, including work with the Botswana–UPenn Partnership. My law studies complement this work through a focus on the governance and institutional decisions that shape healthcare AI.</p>
+      <nav class="about-profiles" aria-label="Academic and social profiles">{% for link in site.social_links %}<a href="{{ link.url | escape }}">{{ link.label }}</a>{% endfor %}</nav>
     </div>
     <aside class="detail-card" aria-label="Current training and fellowships">
       <h3>Currently</h3>
       <ul>
-        <li>PhD student, Bioengineering–Medical Physics, University of Pennsylvania</li>
-        <li>Master in Law student, Penn Carey Law</li>
-        <li>Innovation Fellow, PC3I, Abramson Cancer Center</li>
-        <li>Lipman Family Fellow, The Wharton School, 2026–2027</li>
-        <li>AI Scientist, RAD-AID International</li>
+        <li><strong>Doctoral training</strong>Bioengineering–Medical Physics, Penn</li>
+        <li><strong>Master in Law</strong>Penn Carey Law</li>
+        <li><strong>Innovation Fellow</strong>PC3I, Abramson Cancer Center</li>
+        <li><strong>Lipman Family Fellow</strong>The Wharton School · 2026–2027</li>
+        <li><strong>AI Scientist</strong>RAD-AID International</li>
       </ul>
     </aside>
   </div>
-</section>
-
-<section id="initiatives" class="section">
-  <div class="section-header">
-    <p class="section-kicker">Research</p>
-    <h2 class="section-title">From model capabilities to clinical use</h2>
-    <p class="section-subtitle">I study how AI interprets medical information, how its outputs should be evaluated, and what it takes to make these systems useful in practice.</p>
-  </div>
-  <div class="research-themes">
-    <div><h3>Medical imaging foundation models</h3><p>Evaluating spatial and anatomical reasoning in vision-language models, with attention to failure modes across imaging modalities and anatomical regions.</p></div>
-    <div><h3>Multi-agent clinical AI</h3><p>Building modular workflows that separate information extraction, reasoning, generation, and evaluation so that intermediate decisions can be inspected.</p></div>
-    <div><h3>Patient communication and cancer care</h3><p>Studying radiology report simplification, patient education, and AI applications in oncology and interventional radiology.</p></div>
-    <div><h3>Evaluation and governance</h3><p>Developing reporting practices and studying the technical, legal, and organizational conditions needed for responsible use of healthcare AI.</p></div>
-  </div>
-  <h3 class="subsection-title">Featured projects and open resources</h3>
-  <div class="card-grid">
-    <article class="card">
-      <p class="project-type">Benchmark · 2026 preprint</p>
-      <h3>SPARC-Rad</h3>
-      <p>A benchmark and evaluation pipeline for spatial and anatomical reasoning in radiology vision-language models. It includes 300 image–question pairs spanning CT, MRI, and radiography, with analyses across modalities and anatomical regions.</p>
-      <div class="publication__links"><a href="https://penn-rail.github.io/SPARC-Rad-Benchmark/">Benchmark</a><a href="https://arxiv.org/abs/2608.00100">Preprint</a></div>
-    </article>
-    <article class="card">
-      <p class="project-type">Open-source framework · 2026 preprint</p>
-      <h3>MARC v1</h3>
-      <p>A configurable framework for Multi-Agent Reasoning and Coordination. Role-specific agents pass information through an explicit sequence, making individual stages easier to inspect. MARC supports API-based and local model backends.</p>
-      <div class="publication__links"><a href="https://github.com/Penn-RAIL/MARC-v1">Code</a><a href="https://arxiv.org/abs/2608.13476">Preprint</a></div>
-    </article>
-    <article class="card">
-      <p class="project-type">Research reporting tool · 2026 preprint</p>
-      <h3>CheckSupport</h3>
-      <p>A locally deployable LLM tool that recommends manuscript reporting checklists and helps complete them using evidence from the manuscript. The workflow supports transparent, auditable research reporting.</p>
-      <div class="publication__links"><a href="https://arxiv.org/abs/2605.16377">Preprint</a></div>
-    </article>
-  </div>
-</section>
-
-<section id="global-health" class="section">
-  <div class="section-header">
-    <p class="section-kicker">Global health and funded research</p>
-    <h2 class="section-title">AI for care delivery and clinical education</h2>
-    <p class="section-subtitle">Work with clinical and community partners to address practical needs in imaging access, patient communication, and radiology training.</p>
-  </div>
-  <div class="card-grid card-grid--two">
-    <article class="card">
-      <h3>Lung disease care in Botswana</h3>
-      <p class="project-type">Google.org Health AI funding · $110,000 team grant</p>
-      <p>I contribute to a collaboration among Penn Medicine, RAD-AID International, and the Botswana–UPenn Partnership to develop MedGemma-based tools for lung disease care. The planned pilot includes AI-assisted triage, structured reporting, and culturally adapted, multilingual patient summaries, alongside training for local healthcare teams.</p>
-      <p>The grant was announced by PC3I in April 2026.</p>
-      <a href="https://pc3i.upenn.edu/news/pc3i-faculty-farouk-dako-and-fellow-satvik-tripathi-receive-google-org-health-ai-grant-to-advance-equitable-lung-disease-care/">Read the project announcement</a>
-    </article>
-    <article class="card">
-      <h3>Interactive radiology resident education</h3>
-      <p class="project-type">Penn Radiology STIR award · $5,000 · 2025</p>
-      <p>This project explores an interactive “must-see cases” platform with LLM-based feedback for radiology residents. Supported by a Penn Radiology research grant and mentored by Tessa S. Cook, the work connects clinical education with the evaluation of AI-assisted learning tools.</p>
-    </article>
-  </div>
-</section>
-
-<section id="atlases" class="section">
-  <div class="section-header"><p class="section-kicker">Open learning resources</p><h2 class="section-title">Interactive medical atlases</h2></div>
-  <div class="atlas-resource-panel">
-    <div><p>A growing collection of free tools for exploring anatomy, circulation and cancer staging, with visual lessons, clinical context and linked references.</p><p class="atlas-resource-scope">Educational resources; each atlas explains its sources and limitations.</p><a class="btn btn--primary" href="{{ '/atlases/' | relative_url }}">Explore the atlas collection ↗</a></div>
-    <nav class="atlas-resource-links" aria-label="Individual medical atlases">{% for atlas in site.data.atlases %}{% unless atlas.published == false %}<a href="{{ atlas.id | prepend: '/' | append: '/' | relative_url }}"><strong>{{ atlas.name | escape }}</strong><span>{{ atlas.topic | escape }} ↗</span></a>{% endunless %}{% endfor %}</nav>
-  </div>
-</section>
-
-{% include publications.md %}
-
-<section id="background" class="section">
-  <div class="section-header"><p class="section-kicker">Background</p><h2 class="section-title">Education and research experience</h2></div>
-  <div class="card-grid">
-    <article class="card"><h3>Doctor of Philosophy</h3><p>University of Pennsylvania<br>Bioengineering–Medical Physics<br>Advisor: James Gee, PhD<br>Expected 2031</p></article>
-    <article class="card"><h3>Master in Law</h3><p>University of Pennsylvania Carey Law School<br>Focus: Healthcare and AI<br>Dean’s Scholarship<br>Expected 2030</p></article>
-    <article class="card"><h3>Bachelor of Science</h3><p>Drexel University<br>Interdisciplinary Studies<br>Focus: Computer Science, Public Health, and Medicine<br>June 2026</p></article>
-  </div>
-  <h3 class="subsection-title">Research collaborations and industry experience</h3>
-  <div class="card-grid">
-    <article class="card"><h3>Penn Medicine</h3><p>Research across Radiology and Radiation Oncology, including the Center for Practice Transformation with Tessa S. Cook, global health work with Farouk Dako, and the McBeth Lab with Rafe McBeth. Innovation Fellow at PC3I since June 2025.</p></article>
-    <article class="card"><h3>MGH and Harvard</h3><p>Research experience with Christopher P. Bridge and the Quantitative Translational Imaging in Medicine laboratory at the Martinos Center, and with Dania Daye in vascular and interventional radiology. Earlier work includes the Zitnik Lab and Harvard Health Systems Innovation Lab.</p></article>
-    <article class="card"><h3>Subtle Medical and Drexel</h3><p>R&amp;D internships at Subtle Medical in summer 2025 and summer 2026, studying vision-language models for medical imaging. Research at Drexel’s Sparse Coding Lab with Edward Kim focused on biomedical AI and learning in resource-constrained settings.</p></article>
-  </div>
-</section>
-
-<section id="news" class="section">
-  <div class="section-header"><p class="section-kicker">Updates</p><h2 class="section-title">Recent highlights</h2></div>
-  <ul class="news-list">
-    <li class="news-item"><time datetime="2026">2026–2027</time><p>Selected for the Lipman Family Fellowship at the Wharton School.</p></li>
-    <li class="news-item"><time datetime="2026">2026</time><p>Pursuing doctoral training in Bioengineering–Medical Physics and a Master in Law at Penn; awarded a Penn Carey Law Dean’s Scholarship.</p></li>
-    <li class="news-item"><time datetime="2026-08">August 2026</time><p>MARC v1 preprint introduces an open-source framework for multi-agent clinical AI reasoning and coordination.</p></li>
-    <li class="news-item"><time datetime="2026-07">July 2026</time><p>SPARC-Rad preprint introduces a benchmark for spatial and anatomical reasoning in radiology vision-language models.</p></li>
-    <li class="news-item"><time datetime="2026-06">June 2026</time><p>Completed my BS in Interdisciplinary Studies at Drexel University.</p></li>
-    <li class="news-item"><time datetime="2026-05">May 2026</time><p>CheckSupport preprint describes a local LLM workflow for manuscript checklist selection and completion.</p></li>
-    <li class="news-item"><time datetime="2026-04">April 2026</time><p>PC3I announced our team’s $110,000 Google.org Health AI grant supporting planned work in Botswana.</p></li>
-  </ul>
-</section>
-
-<section id="speaking" class="section">
-  <div class="section-header"><p class="section-kicker">Speaking and education</p><h2 class="section-title">Sharing methods and discussing clinical AI</h2><p class="section-subtitle">Selected lectures, conference sessions, and conversations on imaging informatics, global health, and AI evaluation.</p></div>
-  <ul class="speaking-list">
-    <li><strong>Applications of Artificial Intelligence in Interventional Radiology</strong><br>Invited lecture, ARRS Categorical Course, 2026.</li>
-    <li><strong>Agentic State of Mind and LLM/VLM Prompting</strong><br>Invited teaching sessions, Penn Imaging Informatics Fellowship.</li>
-    <li><strong>Towards Global Health AI: Strategy, Planning, and Deployment</strong><br>Invited talk, RAD-AID International Annual Meeting, 2025.</li>
-    <li><strong>Hip vs Hype: Critiquing Trending Topics in Large Language Models</strong><br>Invited talk, SIIM Annual Meeting, 2025.</li>
-    <li><strong>Penn Science Policy Symposium</strong><br>Co-organizer in 2025 and 2026, covering global health and equity, bioethics, and emerging technology.</li>
-    <li><strong>Radiology AI Podcast</strong><br>Associate Editor and lead for the “Hot Takes” series, exploring emerging debates in radiology AI.</li>
-  </ul>
-</section>
-
+<div id="background" class="education-block">
+<h3 class="subsection-title">Education & training</h3>
+<div class="education-grid">
+<article class="education-card"><p class="education-year">PENN · EXPECTED 2031</p><h3>Doctor of Philosophy</h3><p>Bioengineering–Medical Physics<br>University of Pennsylvania<br>Advisor: James Gee, PhD</p></article>
+<article class="education-card"><p class="education-year">PENN CAREY LAW · EXPECTED 2030</p><h3>Master in Law</h3><p>Healthcare and artificial intelligence<br>University of Pennsylvania Carey Law School<br>Dean’s Scholarship</p></article>
+<article class="education-card"><p class="education-year">DREXEL · JUNE 2026</p><h3>Bachelor of Science</h3><p>Interdisciplinary Studies<br>Computer Science, Public Health, and Medicine<br>Drexel University</p></article>
+</div>
+<details class="experience-details"><summary>Research collaborations & industry experience</summary>
+<div class="experience-grid">
+<article><h3>Penn Medicine</h3><p>Research across Radiology and Radiation Oncology, including the Center for Practice Transformation with Tessa S. Cook, global health work with Farouk Dako, and the McBeth Lab with Rafe McBeth. Innovation Fellow at PC3I since June 2025.</p></article>
+<article><h3>MGH & Harvard</h3><p>Research experience with Christopher P. Bridge at the Martinos Center and Dania Daye in vascular and interventional radiology. Earlier work includes the Zitnik Lab and Harvard Health Systems Innovation Lab.</p></article>
+<article><h3>Subtle Medical & Drexel</h3><p>R&amp;D internships at Subtle Medical in summer 2025 and summer 2026, studying vision-language models for medical imaging. Research at Drexel’s Sparse Coding Lab with Edward Kim focused on biomedical AI and learning in resource-constrained settings.</p></article>
+</div></details></div>
+</div></section>
+<section class="section section--wash" aria-label="News and speaking"><div class="container community-grid">
+<div id="news"><p class="section-kicker">In motion</p><h2>Recent highlights.</h2><ul class="news-list"><li class="news-item"><time datetime="2026">2026–2027</time><p>Selected for the Lipman Family Fellowship at the Wharton School.</p></li><li class="news-item"><time datetime="2026">2026</time><p>Pursuing doctoral training in Bioengineering–Medical Physics and a Master in Law at Penn; awarded a Penn Carey Law Dean’s Scholarship.</p></li><li class="news-item"><time datetime="2026-08">August 2026</time><p>MARC v1 preprint introduces an open-source framework for multi-agent clinical AI reasoning and coordination.</p></li></ul><details class="community-details"><summary>More updates</summary><ul class="news-list"><li class="news-item"><time datetime="2026-07">July 2026</time><p>SPARC-Rad preprint introduces a benchmark for spatial and anatomical reasoning in radiology vision-language models.</p></li><li class="news-item"><time datetime="2026-06">June 2026</time><p>Completed my BS in Interdisciplinary Studies at Drexel University.</p></li><li class="news-item"><time datetime="2026-05">May 2026</time><p>CheckSupport preprint describes a local LLM workflow for manuscript checklist selection and completion.</p></li><li class="news-item"><time datetime="2026-04">April 2026</time><p>PC3I announced our team’s $110,000 Google.org Health AI grant supporting planned work in Botswana.</p></li></ul></details></div>
+<div id="speaking"><p class="section-kicker">Beyond the paper</p><h2>Ideas in conversation.</h2><ul class="speaking-list"><li><strong>Applications of Artificial Intelligence in Interventional Radiology</strong>Invited lecture, ARRS Categorical Course, 2026.</li><li><strong>Agentic State of Mind and LLM/VLM Prompting</strong>Invited teaching sessions, Penn Imaging Informatics Fellowship.</li><li><strong>Towards Global Health AI: Strategy, Planning, and Deployment</strong>Invited talk, RAD-AID International Annual Meeting, 2025.</li></ul><details class="community-details"><summary>More speaking & education</summary><ul class="speaking-list"><li><strong>Hip vs Hype: Critiquing Trending Topics in Large Language Models</strong>Invited talk, SIIM Annual Meeting, 2025.</li><li><strong>Penn Science Policy Symposium</strong>Co-organizer in 2025 and 2026, covering global health and equity, bioethics, and emerging technology.</li><li><strong>Radiology AI Podcast</strong>Associate Editor and lead for the “Hot Takes” series, exploring emerging debates in radiology AI.</li></ul></details></div>
+</div></section>
 {% include services.md %}
-
-<section id="contact" class="section">
-  <div class="section-header"><p class="section-kicker">Contact</p><h2 class="section-title">Get in touch</h2></div>
-  <p>I welcome conversations about medical imaging AI, cancer care innovation, global health implementation, and responsible evaluation. For research collaborations, speaking invitations, or questions about the projects here, please email me.</p>
-  <p><a href="mailto:satvik.tripathi@pennmedicine.upenn.edu">satvik.tripathi@pennmedicine.upenn.edu</a><br>Philadelphia, Pennsylvania</p>
-  <div class="publication__links"><a href="https://scholar.google.com/citations?user=d-8xB2sAAAAJ&amp;hl=en">Google Scholar</a><a href="https://github.com/satviktri">GitHub</a><a href="https://www.linkedin.com/in/satvik-tripathi/">LinkedIn</a><a href="{{ '/assets/files/curriculum_vitae.pdf' | relative_url }}">CV (PDF)</a></div>
-</section>
+<section id="contact" class="section contact"><div class="container contact-grid"><div><p class="section-kicker">Let’s connect</p><h2>Good science starts<br>with <em>a conversation.</em></h2></div><div><p>Interested in medical imaging AI, cancer care innovation, or global health? I welcome research collaborations, speaking invitations, and thoughtful questions.</p><a class="contact-email" href="mailto:satvik.tripathi@pennmedicine.upenn.edu"><span>satvik.tripathi@pennmedicine.upenn.edu</span><span aria-hidden="true">↗</span></a><div class="publication__links"><a href="https://scholar.google.com/citations?user=d-8xB2sAAAAJ&amp;hl=en">Google Scholar</a><a href="https://github.com/satviktri">GitHub</a><a href="https://www.linkedin.com/in/satvik-tripathi/">LinkedIn</a><a href="{{ '/assets/files/curriculum_vitae.pdf' | relative_url }}">CV (PDF)</a></div></div></div></section>

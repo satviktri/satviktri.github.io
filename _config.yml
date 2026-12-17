@@ -10,7 +10,7 @@ description: "Satvik Tripathi is a Penn PhD and Master in Law student developing
 keywords: [Satvik Tripathi, medical physics, radiology, medical imaging, artificial intelligence, health law, Penn Medicine, global health]
 url: https://satviktri.github.io
 baseurl: ""
-content_updated: "September 2026"
+content_updated: "December 2026"
 location: "Philadelphia, Pennsylvania"
 canonical: https://satviktri.github.io/
 profile_image: /assets/img/profile-headshot.jpg
@@ -51,3 +51,5 @@ exclude:
   - README.md
   - LICENSE
   - html_source_file/
+  - AGENTS.md
+  - DESIGN_NOTES.md
