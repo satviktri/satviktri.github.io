@@ -100,7 +100,7 @@
   const status = document.querySelector('.publication-status');
   const empty = document.querySelector('.publication-empty');
   if (!publications.length || !controls || !search || !showAll || !status || !empty) return;
-  const records = publications.map(element => ({ element, kind: element.dataset.kind, text: element.textContent.toLocaleLowerCase() }));
+  const records = publications.map(element => ({ element, kind: element.dataset.kind, text: `${element.textContent} ${element.dataset.authors || ''}`.toLocaleLowerCase() }));
   let activeFilter = 'all';
   let expanded = false;
   const initialCount = 6;

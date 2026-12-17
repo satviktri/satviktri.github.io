@@ -19,3 +19,14 @@
 [data-page-hidden=true] *,[data-page-hidden=true] *::before,[data-page-hidden=true] *::after{animation-play-state:paused!important}
 
 .hero__lead>span{display:block}
+
+/* Concise editorial layout: keep visual rhythm without extra text tiers. */
+.hero__grid{min-height:620px;padding-block:64px}
+.project h3{margin-bottom:14px}
+.publication{padding-block:22px}
+.section-header--split:has(.section-aside-link){align-items:center}
+.detail-card{padding-top:0;border-top:0}
+.detail-card li:first-child{padding-top:0}
+@media(min-width:1600px){.hero__grid{min-height:660px}}
+@media(max-width:900px){.hero__grid{min-height:0;padding-block:46px}}
+@media(max-width:650px){.hero__grid{padding-block:30px 38px}.project h3{margin-bottom:12px}.publication{padding-block:20px}}
