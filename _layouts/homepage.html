@@ -23,95 +23,95 @@
     {% if site.favicon_dark %}
     <link rel="icon" media="(prefers-color-scheme: dark)" href="{{ site.favicon_dark }}" type="image/png">
     {% endif %}
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+
+    <meta name="theme-color" content="#142a42">
+    <style>
+      :root{color-scheme:light;--paper:#fbfaf7;--ink:#142a42;--body:#415064;--rule:#d5dbe0;--accent:#155c61;--gold:#946832;--serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+      *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 var(--sans);overflow-wrap:anywhere}[hidden]{display:none!important}
+      img,svg{display:block;max-width:100%}a{color:var(--accent);text-underline-offset:.18em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}a,button{touch-action:manipulation}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #bd823a;outline-offset:4px}
+      .container{width:min(1120px,calc(100% - 4rem));margin-inline:auto}
+      .skip-link{position:fixed;top:.5rem;left:.5rem;z-index:20;background:white;padding:.65rem 1rem;transform:translateY(-150%)}.skip-link:focus{transform:none}
+      .masthead{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--rule)}
+      .masthead__inner{min-height:4.2rem;display:flex;align-items:center;justify-content:space-between;gap:.8rem 2rem;flex-wrap:wrap}
+      .wordmark{font-family:var(--serif);font-size:1.18rem;text-decoration:none;color:var(--ink)}
+      .site-nav{display:flex;gap:clamp(.75rem,2vw,1.5rem);flex-wrap:wrap}.site-nav a,.profiles a{font-size:.88rem;color:var(--body);text-decoration:none}.site-nav a:hover,.profiles a:hover{text-decoration:underline;color:var(--accent)}
+      .menu{font:inherit;font-size:.9rem;padding:.38rem .75rem;border:1px solid var(--rule);background:transparent;color:var(--ink);min-height:44px;border-radius:4px;cursor:pointer}.menu span{margin-left:.35rem}
+      .hero{background:var(--ink);color:#fffdf7;isolation:isolate;overflow:hidden;border-bottom:3px solid #b98e58}
+      .hero__grid{display:grid;grid-template-columns:minmax(220px,300px) minmax(0,1fr);align-items:center;gap:clamp(2rem,7vw,6.8rem);padding-block:clamp(2rem,6vw,5.4rem)}
+      .portrait{position:relative;margin:0;width:100%;max-width:300px}.portrait img{width:100%;height:auto;aspect-ratio:5/6;object-fit:cover;object-position:50% 37%;border:1px solid #acb8c2;border-radius:3px;background:#253d55}.portrait figcaption{font-size:.76rem;color:#d4dfe9;margin-top:.7rem}
+      .hero__copy{position:relative;min-width:0}.eyebrow,.section-kicker{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:750}.eyebrow{color:#eac28b;margin:0 0 .8rem}
+      h1,h2{font-family:var(--serif);font-weight:400;line-height:1.09;letter-spacing:-.035em}
+      h1{font-size:clamp(3.2rem,7.5vw,6.6rem);margin:0 0 1rem;text-wrap:balance}.hero__lead{font:clamp(1.27rem,2.3vw,1.74rem)/1.3 var(--serif);margin:.1rem 0 .7rem;color:#f0d6b3}.hero__affiliation{max-width:57ch;margin:0;color:#d4dfe9}
+      .hero__actions,.profiles,.publication__links,.chip-list{display:flex;flex-wrap:wrap;gap:.6rem 1rem;align-items:center}.hero__actions{margin:1.5rem 0 1.15rem}
+      .profiles a{color:#d4dfe9}.profiles a:hover{color:white}
+      .btn{display:inline-flex;align-items:center;gap:.7rem;min-height:44px;padding:.52rem .9rem;border:1px solid var(--rule);border-radius:4px;text-decoration:none;font-size:.88rem;font-weight:650;transition:background-color .2s ease,color .2s ease,border-color .2s ease}.btn span{font-size:1rem}.btn--primary{background:var(--ink);border-color:var(--ink);color:white}.btn:hover{background:#e4efef;color:var(--ink)}.hero .btn{border-color:#8094a7;color:white}.hero .btn--primary{color:var(--ink);background:#f4dcbb;border-color:#f4dcbb}.hero .btn:hover{color:var(--ink);background:white;border-color:white}
+      .resource-strip{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;padding:1rem 0;border-bottom:1px solid var(--rule)}.resource-strip a{display:inline-flex;align-items:center;gap:.35rem}.resource-strip a,.publication__links a{font-size:.87rem;font-weight:650}
+      .section{padding:clamp(2.8rem,6vw,5.2rem) 0;border-bottom:1px solid var(--rule);scroll-margin-top:5rem}
+      .section-header{max-width:860px;margin-bottom:1.9rem}.section-header p:first-child{margin:0 0 .7rem;color:var(--accent)}.section-title{font-size:clamp(2.05rem,4.6vw,3.65rem);margin:0;text-wrap:balance}.section-subtitle{margin:.85rem 0 0;max-width:68ch}
+      .section p,.section li{color:var(--body)}.section h3{color:var(--ink);line-height:1.3;letter-spacing:-.012em}.section-grid,.card-grid,.research-themes,.service-columns,.atlas-resource-panel{display:grid;gap:1.25rem 2rem}.section-grid,.card-grid--two,.research-themes,.service-columns,.atlas-resource-panel{grid-template-columns:repeat(2,minmax(0,1fr))}.card-grid:not(.card-grid--two){grid-template-columns:repeat(3,minmax(0,1fr))}
+      .detail-card{border-inline-start:2px solid #b98e58;padding:0 0 0 1.4rem;align-self:start}.detail-card h3,.card h3,.research-themes h3{margin:.3rem 0 .6rem}.detail-card ul,.service-list{padding-inline-start:1.15rem}
+      .research-themes>div,.card,.service-col{min-width:0;border-top:1px solid var(--rule);padding-top:1rem}.research-themes p,.card p{margin:.4rem 0 .75rem}.subsection-title{font:1.56rem/1.3 var(--serif);margin:2.3rem 0 1rem}.project-type{font-size:.75rem;font-weight:750;color:var(--accent)!important}
+      .research-plates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1.3rem 0 0}.plate{margin:0;min-width:0;background:#e9eeeb;border:1px solid #d1dcd7;color:#205a5f;border-radius:4px;overflow:hidden}.plate svg{width:100%;height:auto;aspect-ratio:280/100}.plate figcaption{font-size:.77rem;font-weight:650;padding:.48rem .75rem;border-top:1px solid #d1dcd7;color:var(--body)}
+      .plate .trace{stroke-dasharray:6 6}.plate:hover .trace,.plate:focus-within .trace{animation:dash 1.6s ease-out both}.hero__copy{animation:enter .65s ease-out both}@keyframes enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}@keyframes dash{to{stroke-dashoffset:-30}}
+      .news-list,.publication-list{list-style:none;padding:0;margin:0}.news-item,.publication{padding:.95rem 0;border-top:1px solid var(--rule)}.news-item{display:grid;grid-template-columns:9rem minmax(0,1fr);gap:1rem}.news-item time{font-size:.86rem;font-weight:700;color:var(--accent)}.news-item p,.publication p{margin:.12rem 0}.publication__title{font-size:1.02rem;line-height:1.45;margin:0 0 .32rem}.publication__title a{color:var(--ink)}.publication__meta,.publication-footer{font-size:.87rem}.publication-archive{margin:1.5rem 0}.publication-archive summary{cursor:pointer;font-weight:650;color:var(--accent);padding:.65rem 0}
+      .atlas-resource-panel{padding:1.4rem;background:#e9eeeb;border:1px solid #d1dcd7;border-radius:4px}.atlas-resource-panel p:first-child{margin-top:0}.atlas-resource-scope{font-size:.85rem}.atlas-resource-links{display:grid;align-content:start;gap:.55rem}.atlas-resource-links a{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.2rem .7rem;border-bottom:1px solid #cbd8d2;padding:.4rem 0;text-decoration:none}.atlas-resource-links a:hover{text-decoration:underline}.atlas-resource-links span{font-size:.85rem}
+      .speaking-list{padding-inline-start:1.2rem}.speaking-list li+li,.service-list li+li{margin-top:.5rem}.site-footer{color:var(--body);font-size:.85rem;padding-block:1.25rem}.site-footer .container{display:flex;justify-content:space-between;gap:.2rem 2rem;flex-wrap:wrap}
+      @media(max-width:850px){.site-nav{flex-basis:100%;padding-bottom:.8rem}.hero__grid{gap:2.3rem}.card-grid:not(.card-grid--two){grid-template-columns:repeat(2,minmax(0,1fr))}}
+      @media(max-width:620px){.container{width:calc(100% - 2rem)}.hero__grid{grid-template-columns:1fr;gap:1.3rem}.portrait{width:min(45vw,178px)}.portrait figcaption{font-size:.69rem}.eyebrow{font-size:.66rem}.hero__actions{margin-block:1.1rem}.section-grid,.card-grid,.card-grid:not(.card-grid--two),.research-themes,.service-columns,.atlas-resource-panel{grid-template-columns:1fr}.research-plates{grid-template-columns:repeat(3,minmax(0,1fr));gap:.4rem}.plate figcaption{padding:.25rem .35rem;font-size:.66rem}.news-item{grid-template-columns:1fr;gap:0}.site-nav a{padding:.35rem .4rem}.hero h1{font-size:clamp(2.8rem,10vw,4rem)}}
+      @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+    </style>
   </head>
-  <body>
+  <body id="top">
     <a class="skip-link" href="#main-content">Skip to content</a>
-    <header class="site-header">
-      <div class="container header-layout">
-        <div class="hero-top-shell">
-          <div class="hero-top">
-            {% if site.profile_image %}
-            <div class="hero-photo">
-              <img class="identity__avatar" src="{{ site.profile_image }}" alt="Portrait of {{ site.title }}">
-            </div>
-            {% endif %}
-            <div class="hero-card">
-              <h1 class="identity__name">{{ site.title }}</h1>
-              {% if site.role %}
-              <p class="identity__role">{{ site.role }}</p>
-              {% endif %}
-              {% if site.tagline %}
-              <p class="identity__tagline">{{ site.tagline }}</p>
-              {% endif %}
-              <div class="hero-ctas" aria-label="Primary actions">
-                <a class="btn btn--primary" href="#initiatives">Research</a>
-                <a class="btn btn--outline" href="#publications">Publications</a>
-                <a class="btn btn--outline" href="{{ '/assets/files/curriculum_vitae.pdf' | relative_url }}">CV (PDF)</a>
-                <a class="btn btn--outline" href="#contact">Contact</a>
-                <a class="btn btn--outline" href="{{ '/atlases/' | relative_url }}">Medical atlases</a>
-              </div>
-              {% if site.affiliations %}
-              <ul class="identity__affiliations">
-                {% for affiliation in site.affiliations %}
-                <li>
-                  {% if affiliation.url %}
-                  <a href="{{ affiliation.url }}">{{ affiliation.name }}</a>
-                  {% else %}
-                  {{ affiliation.name }}
-                  {% endif %}
-                </li>
-                {% endfor %}
-              </ul>
-              {% endif %}
-            </div>
-            <aside class="hero-social" aria-label="Contact and profile links">
-              <p class="hero-social__label">Connect</p>
-            {% if site.location %}
-            <p class="contact-block__item">{{ site.location }}</p>
-            {% endif %}
-            {% if site.email %}
-            <p class="contact-block__item">{{ site.email }}</p>
-            {% endif %}
-            {% if site.social_links %}
-            <nav class="contact-block__links" aria-label="Profile links">
-              {% for link in site.social_links %}
-              <a href="{{ link.url }}">{{ link.label }}</a>
-              {% endfor %}
-            </nav>
-            {% endif %}
-            </aside>
-          </div>
-        </div>
-      </div>
-      <div class="container site-nav-wrapper" role="navigation">
-        <button class="site-nav__toggle" type="button" aria-expanded="false" aria-controls="site-navigation">
-          <span class="site-nav__toggle-box" aria-hidden="true">
-            <span class="site-nav__toggle-line"></span>
-            <span class="site-nav__toggle-line"></span>
-            <span class="site-nav__toggle-line"></span>
-          </span>
-          <span class="site-nav__toggle-label">Menu</span>
-        </button>
-        <nav id="site-navigation" class="site-nav" aria-label="Section navigation">
-          <a href="#about">About</a>
-          <a href="#initiatives">Research</a>
-          <a href="#global-health">Global Health</a>
-          <a href="#atlases">Atlases</a>
-          <a href="#publications">Publications</a>
-          <a href="#background">Background</a>
-          <a href="#news">News</a>
-          <a href="#speaking">Speaking</a>
-          <a href="#service">Service</a>
-          <a href="#contact">Contact</a>
+    <div class="masthead">
+      <div class="container masthead__inner">
+        <a href="#top" class="wordmark">{{ site.title }}</a>
+        <button class="menu" type="button" aria-controls="site-navigation" aria-expanded="false" hidden>Menu <span aria-hidden="true">≡</span></button>
+        <nav class="site-nav" id="site-navigation" aria-label="Site navigation">
+          <a href="#initiatives">Research</a><a href="#publications">Publications</a><a href="#global-health">Global Health</a><a href="#atlases">Atlases</a><a href="#background">Background</a><a href="#contact">Contact</a>
         </nav>
+      </div>
+    </div>
+    <header class="hero">
+      <div class="container hero__grid">
+        {% if site.profile_image %}
+        <figure class="portrait">
+          <img src="{{ site.profile_image | relative_url }}" alt="Portrait of {{ site.title }}" width="400" height="480" fetchpriority="high">
+          <figcaption>Philadelphia, Pennsylvania</figcaption>
+        </figure>
+        {% endif %}
+        <div class="hero__copy">
+          <p class="eyebrow">Bioengineering · Medical Physics · Law</p>
+          <h1>{{ site.title }}</h1>
+          <p class="hero__lead">{{ site.tagline }}</p>
+          <p class="hero__affiliation">PhD student in Bioengineering–Medical Physics at the University of Pennsylvania and Master in Law student at Penn Carey Law.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#publications">Selected publications <span aria-hidden="true">↓</span></a>
+            <a class="btn" href="{{ '/assets/files/curriculum_vitae.pdf' | relative_url }}">CV (PDF) <svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4m-6 0h6v6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+          </div>
+          {% if site.social_links %}
+          <nav class="profiles" aria-label="Academic and social profiles">
+            {% for link in site.social_links %}<a href="{{ link.url }}">{{ link.label }}</a>{% endfor %}
+          </nav>
+          {% endif %}
+        </div>
       </div>
     </header>
     <main id="main-content" class="container main-content">
-      {{ content }}
+      <aside class="resource-strip" aria-label="Open projects">
+        <a href="https://ghetregistry.com/">GHET Registry <svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4m-6 0h6v6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+        <a href="{{ '/atlases/' | relative_url }}">Interactive medical atlases <svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4m-6 0h6v6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+      </aside>
+      {% capture research_plates %}
+      <div class="research-plates" aria-label="Research illustrations">
+        <figure class="plate"><svg viewBox="0 0 280 100" aria-hidden="true" focusable="false" fill="none"><g stroke="currentColor" stroke-width="1.4"><rect x="94" y="14" width="92" height="72" rx="4"/><ellipse cx="140" cy="50" rx="31" ry="27"/><path d="M136 29c-21 0-26 39-7 41 12 2 7-18 8-38m7-3c21 0 26 39 7 41-12 2-7-18-8-38"/><path class="trace" d="M69 50h142M140 7v86"/></g><circle cx="154" cy="57" r="4" fill="#946832"/></svg><figcaption>Imaging</figcaption></figure>
+        <figure class="plate"><svg viewBox="0 0 280 100" aria-hidden="true" focusable="false" fill="none"><g stroke="currentColor" stroke-width="1.5"><rect x="56" y="34" width="39" height="32" rx="4"/><rect x="120" y="34" width="39" height="32" rx="4"/><rect x="184" y="34" width="39" height="32" rx="4"/><path d="M64 44h22m-22 6h16m-16 6h21m68-6h-27m14-8v16m54-8 7 7 12-15"/><path class="trace" d="M95 50h25m39 0h25"/><path d="M113 46l6 4-6 4m64-8 6 4-6 4"/></g></svg><figcaption>AI evaluation</figcaption></figure>
+        <figure class="plate"><svg viewBox="0 0 280 100" aria-hidden="true" focusable="false" fill="none"><g stroke="currentColor" stroke-width="1.4"><circle cx="140" cy="50" r="34"/><ellipse cx="140" cy="50" rx="16" ry="34"/><path d="M106 50h68m-63-18h58m-58 36h58"/><path class="trace" d="M95 62c-21 2-20-24 9-36 29-13 75-17 81-2 4 8-5 15-16 21"/></g><circle cx="155" cy="47" r="4" fill="#946832"/><circle cx="118" cy="35" r="4" fill="#946832"/></svg><figcaption>Global health</figcaption></figure>
+      </div>
+      {% endcapture %}
+      {% assign research_boundary = '<h3 class="subsection-title">Featured projects and open resources</h3>' %}
+      {% assign insert_plates = research_plates | append: research_boundary %}
+      {{ content | replace_first: research_boundary, insert_plates }}
     </main>
     <footer class="site-footer">
       <div class="container">
@@ -120,50 +120,28 @@
       </div>
     </footer>
     <script>
-      (function () {
-        const toggle = document.querySelector('.site-nav__toggle');
-        const nav = document.querySelector('#site-navigation');
-        if (!toggle || !nav) return;
-        function closeMenu() {
-          toggle.setAttribute('aria-expanded', 'false');
-          nav.classList.remove('is-open');
-        }
-        toggle.addEventListener('click', function () {
-          const isOpen = toggle.getAttribute('aria-expanded') === 'true';
-          toggle.setAttribute('aria-expanded', String(!isOpen));
-          nav.classList.toggle('is-open', !isOpen);
-        });
-        nav.addEventListener('click', function (event) {
-          if (event.target instanceof Element && event.target.tagName.toLowerCase() === 'a') {
-            closeMenu();
+      (() => {
+        const menu = document.querySelector('.menu'), nav = document.querySelector('#site-navigation');
+        const mobile = window.matchMedia('(max-width: 850px)');
+        const setMenu = (open) => {
+          nav.hidden = mobile.matches && !open;
+          menu.hidden = !mobile.matches;
+          menu.setAttribute('aria-expanded', String(mobile.matches && open));
+        };
+        setMenu(false);
+        mobile.addEventListener('change', () => setMenu(false));
+        menu.addEventListener('click', () => setMenu(menu.getAttribute('aria-expanded') !== 'true'));
+        nav.addEventListener('click', (event) => {
+          const link = event.target.closest('a');
+          if (link && mobile.matches) {
+            setMenu(false);
+            const target = document.querySelector(link.hash);
+            if (target) { target.tabIndex = -1; target.focus({preventScroll:true}); }
           }
         });
-        window.addEventListener('resize', function () {
-          if (window.matchMedia('(min-width: 761px)').matches) {
-            nav.classList.remove('is-open');
-            toggle.setAttribute('aria-expanded', 'false');
-          }
+        document.addEventListener('keydown', (event) => {
+          if (event.key === 'Escape' && !nav.hidden && mobile.matches) { setMenu(false); menu.focus(); }
         });
-
-        const links = Array.from(nav.querySelectorAll('a'));
-        const sections = links
-          .map(link => document.querySelector(link.getAttribute('href')))
-          .filter(Boolean);
-
-        if (sections.length) {
-          const observer = new IntersectionObserver(
-            (entries) => {
-              const visible = entries
-                .filter(entry => entry.isIntersecting)
-                .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
-              if (!visible) return;
-              const id = '#' + visible.target.id;
-              links.forEach(link => link.classList.toggle('is-active', link.getAttribute('href') === id));
-            },
-            { rootMargin: '-35% 0px -45% 0px', threshold: [0.2, 0.4, 0.6] }
-          );
-          sections.forEach(section => observer.observe(section));
-        }
       })();
     </script>
     {% include analytics.html %}
