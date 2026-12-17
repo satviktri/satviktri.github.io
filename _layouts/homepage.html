@@ -26,7 +26,7 @@
 
     <meta name="theme-color" content="#142a42">
     <style>
-      :root{color-scheme:light;--paper:#fbfaf7;--ink:#142a42;--body:#415064;--rule:#d5dbe0;--accent:#155c61;--gold:#946832;--serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+      :root{color-scheme:light;--paper:#fff;--ink:#142a42;--body:#415064;--rule:#d6e0e9;--accent:#225b87;--gold:#996334;--serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
       *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 var(--sans);overflow-wrap:anywhere}[hidden]{display:none!important}
       img,svg{display:block;max-width:100%}a{color:var(--accent);text-underline-offset:.18em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}a,button{touch-action:manipulation}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #bd823a;outline-offset:4px}
       .container{width:min(1120px,calc(100% - 4rem));margin-inline:auto}
@@ -37,7 +37,7 @@
       .site-nav{display:flex;gap:clamp(.75rem,2vw,1.5rem);flex-wrap:wrap}.site-nav a,.profiles a{font-size:.88rem;color:var(--body);text-decoration:none}.site-nav a:hover,.profiles a:hover{text-decoration:underline;color:var(--accent)}
       .menu{font:inherit;font-size:.9rem;padding:.38rem .75rem;border:1px solid var(--rule);background:transparent;color:var(--ink);min-height:44px;border-radius:4px;cursor:pointer}.menu span{margin-left:.35rem}
       .hero{background:var(--ink);color:#fffdf7;isolation:isolate;overflow:hidden;border-bottom:3px solid #b98e58}
-      .hero__grid{display:grid;grid-template-columns:minmax(220px,300px) minmax(0,1fr);align-items:center;gap:clamp(2rem,7vw,6.8rem);padding-block:clamp(2rem,6vw,5.4rem)}
+      .hero__grid{position:relative;display:grid;grid-template-columns:minmax(220px,300px) minmax(0,1fr);align-items:center;gap:clamp(2rem,7vw,6.8rem);padding-block:clamp(2rem,6vw,5.4rem)}
       .portrait{position:relative;margin:0;width:100%;max-width:300px}.portrait img{width:100%;height:auto;aspect-ratio:5/6;object-fit:cover;object-position:50% 37%;border:1px solid #acb8c2;border-radius:3px;background:#253d55}.portrait figcaption{font-size:.76rem;color:#d4dfe9;margin-top:.7rem}
       .hero__copy{position:relative;min-width:0}.eyebrow,.section-kicker{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:750}.eyebrow{color:#eac28b;margin:0 0 .8rem}
       h1,h2{font-family:var(--serif);font-weight:400;line-height:1.09;letter-spacing:-.035em}
@@ -51,10 +51,16 @@
       .section p,.section li{color:var(--body)}.section h3{color:var(--ink);line-height:1.3;letter-spacing:-.012em}.section-grid,.card-grid,.research-themes,.service-columns,.atlas-resource-panel{display:grid;gap:1.25rem 2rem}.section-grid,.card-grid--two,.research-themes,.service-columns,.atlas-resource-panel{grid-template-columns:repeat(2,minmax(0,1fr))}.card-grid:not(.card-grid--two){grid-template-columns:repeat(3,minmax(0,1fr))}
       .detail-card{border-inline-start:2px solid #b98e58;padding:0 0 0 1.4rem;align-self:start}.detail-card h3,.card h3,.research-themes h3{margin:.3rem 0 .6rem}.detail-card ul,.service-list{padding-inline-start:1.15rem}
       .research-themes>div,.card,.service-col{min-width:0;border-top:1px solid var(--rule);padding-top:1rem}.research-themes p,.card p{margin:.4rem 0 .75rem}.subsection-title{font:1.56rem/1.3 var(--serif);margin:2.3rem 0 1rem}.project-type{font-size:.75rem;font-weight:750;color:var(--accent)!important}
-      .research-plates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1.3rem 0 0}.plate{margin:0;min-width:0;background:#e9eeeb;border:1px solid #d1dcd7;color:#205a5f;border-radius:4px;overflow:hidden}.plate svg{width:100%;height:auto;aspect-ratio:280/100}.plate figcaption{font-size:.77rem;font-weight:650;padding:.48rem .75rem;border-top:1px solid #d1dcd7;color:var(--body)}
+      .hero__contour{position:absolute;z-index:-1;right:max(-7rem,-11vw);bottom:-11%;width:min(55vw,560px);color:#afcbe1;opacity:.12;pointer-events:none}
+      .section-map,.atlas-plate{margin:0 0 1.5rem;display:block;background:#eff5fa;color:#28638e;border:1px solid #d4e1ed;border-radius:4px;overflow:hidden}
+      .section-map svg,.atlas-plate svg{width:100%;height:auto}
+      .section-map figcaption,.atlas-plate figcaption{padding:.55rem .85rem;font-size:.76rem;border-top:1px solid #d4e1ed;color:var(--body)}
+      .atlas-art{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem}.atlas-art .atlas-plate{min-width:0}
+      @media(max-width:620px){.hero__contour{width:70vw;right:-13vw;bottom:0}.atlas-art{gap:.4rem}.atlas-plate figcaption{padding:.35rem .4rem;font-size:.68rem}}
+      .research-plates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1.3rem 0 0}.plate{margin:0;min-width:0;background:#eff5fa;border:1px solid #d4e1ed;color:#28638e;border-radius:4px;overflow:hidden}.plate svg{width:100%;height:auto;aspect-ratio:280/100}.plate figcaption{font-size:.77rem;font-weight:650;padding:.48rem .75rem;border-top:1px solid #d4e1ed;color:var(--body)}
       .plate .trace{stroke-dasharray:6 6}.plate:hover .trace,.plate:focus-within .trace{animation:dash 1.6s ease-out both}.hero__copy{animation:enter .65s ease-out both}@keyframes enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}@keyframes dash{to{stroke-dashoffset:-30}}
       .news-list,.publication-list{list-style:none;padding:0;margin:0}.news-item,.publication{padding:.95rem 0;border-top:1px solid var(--rule)}.news-item{display:grid;grid-template-columns:9rem minmax(0,1fr);gap:1rem}.news-item time{font-size:.86rem;font-weight:700;color:var(--accent)}.news-item p,.publication p{margin:.12rem 0}.publication__title{font-size:1.02rem;line-height:1.45;margin:0 0 .32rem}.publication__title a{color:var(--ink)}.publication__meta,.publication-footer{font-size:.87rem}.publication-archive{margin:1.5rem 0}.publication-archive summary{cursor:pointer;font-weight:650;color:var(--accent);padding:.65rem 0}
-      .atlas-resource-panel{padding:1.4rem;background:#e9eeeb;border:1px solid #d1dcd7;border-radius:4px}.atlas-resource-panel p:first-child{margin-top:0}.atlas-resource-scope{font-size:.85rem}.atlas-resource-links{display:grid;align-content:start;gap:.55rem}.atlas-resource-links a{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.2rem .7rem;border-bottom:1px solid #cbd8d2;padding:.4rem 0;text-decoration:none}.atlas-resource-links a:hover{text-decoration:underline}.atlas-resource-links span{font-size:.85rem}
+      .atlas-resource-panel{padding:1.4rem;background:#eff5fa;border:1px solid #d4e1ed;border-radius:4px}.atlas-resource-panel p:first-child{margin-top:0}.atlas-resource-scope{font-size:.85rem}.atlas-resource-links{display:grid;align-content:start;gap:.55rem}.atlas-resource-links a{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.2rem .7rem;border-bottom:1px solid #cfddeb;padding:.4rem 0;text-decoration:none}.atlas-resource-links a:hover{text-decoration:underline}.atlas-resource-links span{font-size:.85rem}
       .speaking-list{padding-inline-start:1.2rem}.speaking-list li+li,.service-list li+li{margin-top:.5rem}.site-footer{color:var(--body);font-size:.85rem;padding-block:1.25rem}.site-footer .container{display:flex;justify-content:space-between;gap:.2rem 2rem;flex-wrap:wrap}
       @media(max-width:850px){.site-nav{flex-basis:100%;padding-bottom:.8rem}.hero__grid{gap:2.3rem}.card-grid:not(.card-grid--two){grid-template-columns:repeat(2,minmax(0,1fr))}}
       @media(max-width:620px){.container{width:calc(100% - 2rem)}.hero__grid{grid-template-columns:1fr;gap:1.3rem}.portrait{width:min(45vw,178px)}.portrait figcaption{font-size:.69rem}.eyebrow{font-size:.66rem}.hero__actions{margin-block:1.1rem}.section-grid,.card-grid,.card-grid:not(.card-grid--two),.research-themes,.service-columns,.atlas-resource-panel{grid-template-columns:1fr}.research-plates{grid-template-columns:repeat(3,minmax(0,1fr));gap:.4rem}.plate figcaption{padding:.25rem .35rem;font-size:.66rem}.news-item{grid-template-columns:1fr;gap:0}.site-nav a{padding:.35rem .4rem}.hero h1{font-size:clamp(2.8rem,10vw,4rem)}}
@@ -74,9 +80,10 @@
     </div>
     <header class="hero">
       <div class="container hero__grid">
+        <svg class="hero__contour" viewBox="0 0 490 430" aria-hidden="true" focusable="false" fill="none"><g stroke="currentColor"><path d="M253 17c108-3 216 78 224 185 11 143-112 208-221 211C129 416 13 344 13 224 13 113 130 21 253 17Z"/><path d="M254 45c92-4 192 63 196 161 8 114-93 177-191 179C150 388 40 325 40 224c0-92 106-175 214-179Z"/><path d="M254 73c77-4 158 53 163 134 5 95-76 148-162 148-92 0-183-48-183-132 0-77 90-145 182-150Z"/><path d="M252 102c62-3 133 47 135 111 3 77-61 114-132 114-80 0-153-36-154-104 0-64 72-116 151-121Z"/><path d="M251 132c47-4 108 32 108 82 0 60-45 86-104 86-66 0-126-28-124-81 2-47 56-82 120-87Z"/><path d="M251 162c37-5 74 20 75 54 1 41-32 54-73 54-47 0-91-20-92-53-1-32 43-51 90-55Z"/><path d="M250 192c22-2 47 10 48 26 2 22-21 27-47 27-25 0-58-10-57-27 1-14 28-24 56-26Z"/><path stroke-dasharray="4 7" d="M250 0v430M0 215h490"/></g></svg>
         {% if site.profile_image %}
         <figure class="portrait">
-          <img src="{{ site.profile_image | relative_url }}" alt="Portrait of {{ site.title }}" width="400" height="480" fetchpriority="high">
+          <img src="{{ site.profile_image | relative_url }}" alt="Portrait of {{ site.title }}" width="900" height="1067" fetchpriority="high">
           <figcaption>Philadelphia, Pennsylvania</figcaption>
         </figure>
         {% endif %}
@@ -111,7 +118,27 @@
       {% endcapture %}
       {% assign research_boundary = '<h3 class="subsection-title">Featured projects and open resources</h3>' %}
       {% assign insert_plates = research_plates | append: research_boundary %}
-      {{ content | replace_first: research_boundary, insert_plates }}
+            {% capture collaboration_illustration %}
+      <figure class="section-map">
+        <svg viewBox="0 0 720 132" aria-hidden="true" focusable="false" fill="none">
+          <g stroke="currentColor" opacity=".16"><path d="M0 36h720M0 66h720M0 96h720M120 0v132m120-132v132m120-132v132m120-132v132m120-132v132"/></g>
+          <g stroke="currentColor" stroke-width="1.5"><circle cx="176" cy="69" r="30"/><circle cx="544" cy="69" r="30"/><path d="M163 77h26m-24-2V64l11-8 11 8v11m-15 0v-8h8v8m354-12v14h20V63l-10-7-10 7m10 1v9m-5-5h10"/><path class="trace" d="M207 69c102-63 204-63 306 0"/><path d="M207 69c102 63 204 63 306 0" opacity=".32"/><circle cx="360" cy="21" r="4" fill="#996334" stroke="none"/><circle cx="360" cy="116" r="4" fill="#996334" stroke="none"/></g>
+        </svg>
+        <figcaption>Research collaboration across Philadelphia and Botswana · schematic</figcaption>
+      </figure>
+      {% endcapture %}
+      {% capture atlas_illustration %}
+      <div class="atlas-art" aria-label="Illustrations of atlas topics">
+        <figure class="atlas-plate"><svg viewBox="0 0 220 100" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M110 76c-9-7-36-23-36-43 0-18 24-22 36-6 12-16 36-12 36 6 0 20-27 36-36 43Z"/><path d="M110 59V41l-8-8m8 14 10-11m-10 17-10-5m10 10 12-7"/><path class="trace" d="M50 59h17m85 0h18"/><circle cx="110" cy="58" r="3" fill="#996334" stroke="none"/></svg><figcaption>Anatomy and circulation</figcaption></figure>
+        <figure class="atlas-plate"><svg viewBox="0 0 220 100" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="75" y="19" width="70" height="62" rx="4"/><circle cx="110" cy="50" r="20"/><path class="trace" d="M64 50h92m-46-38v76"/><circle cx="116" cy="45" r="5" fill="#996334" stroke="none"/></svg><figcaption>Medical imaging</figcaption></figure>
+        <figure class="atlas-plate"><svg viewBox="0 0 220 100" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M67 70h86M77 61h17V49h16V37h16V25h17"/><circle cx="85" cy="59" r="3"/><circle cx="108" cy="47" r="3"/><circle cx="130" cy="33" r="3" fill="#996334" stroke="none"/></svg><figcaption>Cancer staging</figcaption></figure>
+      </div>
+      {% endcapture %}
+      {% assign collaboration_anchor = '<div class="card-grid card-grid--two">' %}
+      {% assign atlas_anchor = '<div class="atlas-resource-panel">' %}
+      {% assign insert_collaboration = collaboration_illustration | append: collaboration_anchor %}
+      {% assign insert_atlas = atlas_illustration | append: atlas_anchor %}
+      {{ content | replace_first: research_boundary, insert_plates | replace_first: collaboration_anchor, insert_collaboration | replace_first: atlas_anchor, insert_atlas }}
     </main>
     <footer class="site-footer">
       <div class="container">
